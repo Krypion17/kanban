@@ -4,24 +4,42 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
         <link rel="stylesheet" href="main.css">
-        <script src="main.js"></script>
+        <script defer src="main.js"></script>
         <title>Kanban</title>
     </head>
     <body>
-        <div class="board">
+        <!-- Card template -->
+        <template id="card-temp">
+            <div class="card">
+                <label contenteditable>Card Name</label>
+            </div>
+        </template>
+        <!-- Column template -->
+        <template id="column-temp">
             <div class="column">
                 <div class="colheader">
                     <label contenteditable>Column Name</label>
-                    <button>🗑︎</button>
+                    <button onclick="removeCol(this)">🗑︎</button>
                 </div>
-                <div id="cards">
+                <div id="cards" class="cards">
+                </div>
+                <button class="addcard" onclick="addCard(this)">+</button>
+            </div>
+        </template>
+        <div class="board" id="board">
+            <div class="column">
+                <div class="colheader">
+                    <label contenteditable>Column Name</label>
+                    <button onclick="removeCol(this)">🗑︎</button>
+                </div>
+                <div id="cards" class="cards">
                     <div class="card">
                         <label contenteditable>Card Name</label>
                     </div>
                 </div>
-                <button class="addcard">+</button>
+                <button class="addcard" onclick="addCard(this)">+</button>
             </div>
-            <button class="addcolumn">+ Add Column</button>
+            <button class="addcolumn" onclick="addColumn()">+ Add Column</button>
         </div>
     </body>
 </html>
