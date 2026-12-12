@@ -1,0 +1,36 @@
+.board {
+    display: flex;
+    align-items: flex-start;
+    margin: 10px;
+    column-gap: 10px;
+}
+
+.column {
+    padding: 10px;
+    border: darkgray solid 1px;
+    border-radius: 10px;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: space-between;
+}
+
+.colheader {
+    display: flex;
+    column-gap: 10px;
+    align-items: center;
+}
+
+.addcard {
+    width: 100%;
+}
+
+.card {
+    border: darkgray solid 1px;
+    border-radius: 5px;
+    width: 100%;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+    padding: 10px;
+}

@@ -3,9 +3,25 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="main.css">
+        <script src="main.js"></script>
         <title>Kanban</title>
     </head>
     <body>
-
+        <div class="board">
+            <div class="column">
+                <div class="colheader">
+                    <label contenteditable>Column Name</label>
+                    <button>🗑︎</button>
+                </div>
+                <div id="cards">
+                    <div class="card">
+                        <label contenteditable>Card Name</label>
+                    </div>
+                </div>
+                <button class="addcard">+</button>
+            </div>
+            <button class="addcolumn">+ Add Column</button>
+        </div>
     </body>
 </html>
