@@ -1,8 +1,14 @@
+label {
+    user-select: none;
+}
+
 .board {
     display: flex;
     align-items: flex-start;
     margin: 10px;
     column-gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
 }
 
 .column {
@@ -31,6 +37,8 @@
     flex-direction: column;
     row-gap: 10px;
     justify-content: space-between;
+    min-height: 30px;
+    border-radius: 5px;
 }
 
 .card {

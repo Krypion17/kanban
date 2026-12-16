@@ -10,7 +10,7 @@
     <body>
         <!-- Card template -->
         <template id="card-temp">
-            <div class="card">
+            <div class="card" draggable="true" ondragstart="cardDrag(event)">
                 <label contenteditable>Card Name</label>
             </div>
         </template>
@@ -21,7 +21,7 @@
                     <label contenteditable>Column Name</label>
                     <button onclick="removeCol(this)">🗑︎</button>
                 </div>
-                <div id="cards" class="cards">
+                <div id="cards" class="cards" ondragenter="dragEnter(event)" ondragover="hoverCard(event)" ondragleave="reset(event)" ondrop="dropCard(event)">
                 </div>
                 <button class="addcard" onclick="addCard(this)">+</button>
             </div>
